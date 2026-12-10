@@ -4,7 +4,7 @@
 %define stable %([ "`echo %{version} |cut -d. -f3`" -ge 80 ] && echo -n un; echo -n stable)
 
 Name: merkuro
-Version: 26.08.3
+Version: 26.12.0
 Release: %{?git:0.%{git}.}1
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/pim/merkuro/-/archive/%{gitbranch}/merkuro-%{gitbranchd}.tar.bz2#/merkuro-%{git}.tar.bz2
@@ -14,7 +14,6 @@ Source0:        https://download.kde.org/%{stable}/release-service/%{version}/sr
 # AddressBookMenu.qml imports org.kde.merkuro, which exists only in the Flatpak
 # launcher. MailBoxListPage.qml imports org.kde.raven, but MailBoxList lives in
 # org.kde.merkuro.mail. Neither module is packaged.
-Patch0:		merkuro-26.08.3-drop-unused-qml-imports.patch
 Summary: Calendar application to sync with external services (Nextcloud, GMail, ...)
 URL: https://invent.kde.org/pim/merkuro
 License: GPL
@@ -56,13 +55,15 @@ BuildRequires: cmake(KPim6AkonadiSearch)
 BuildRequires: cmake(Freetype)
 BuildRequires: cmake(Fontconfig)
 BuildRequires: cmake(KPim6MailCommon)
-BuildRequires: cmake(KPim6CalendarUtils)
 BuildRequires: cmake(KPim6IdentityManagementCore)
 BuildRequires: cmake(KPim6AkonadiCalendar)
 BuildRequires: cmake(KPim6MailTransport)
 BuildRequires: cmake(Gpgmepp)
 BuildRequires: cmake(KF6TextTemplate)
 BuildRequires: cmake(KPim6MimeTreeParserCore)
+BuildRequires:	cmake(KPim6MessageCore)
+BuildRequires:	cmake(KPim6MessageList)
+BuildRequires:	cmake(KPim6MessageComposer)
 
 %rename plasma6-merkuro
 
