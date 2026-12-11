@@ -86,6 +86,9 @@ A calendar application using Akonadi to sync with external services
 %{_datadir}/qlogging-categories6/merkuro.categories
 %{_datadir}/qlogging-categories6/merkuro.contact.categories
 %{_datadir}/knotifications6/merkuro.mail.notifyrc
+%{_datadir}/config.kcfg/merkuro-calendar.kcfg
+%{_datadir}/config.kcfg/merkuro-contact.kcfg
+%{_datadir}/config.kcfg/merkuro-mail.kcfg
 %{_libdir}/libMerkuroComponents.so*
 %{_libdir}/libmerkuro_contact.so*
 %{_qtdir}/qml/org/kde/merkuro
