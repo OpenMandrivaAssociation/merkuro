@@ -64,6 +64,17 @@ BuildRequires: cmake(KPim6MimeTreeParserCore)
 BuildRequires:	cmake(KPim6MessageCore)
 BuildRequires:	cmake(KPim6MessageList)
 BuildRequires:	cmake(KPim6MessageComposer)
+BuildRequires: cmake(KF6Crash)
+BuildRequires: cmake(KF6Purpose)
+BuildRequires: cmake(KF6Mime)
+BuildRequires: cmake(KPim6Akonadi)
+BuildRequires: cmake(KPim6AkonadiContactCore)
+BuildRequires: cmake(KPim6AkonadiMime)
+BuildRequires: cmake(KPim6Libkleo)
+BuildRequires: cmake(KPim6Libkdepim)
+BuildRequires: cmake(KPim6Mbox)
+BuildRequires: cmake(KPim6PimCommonAkonadi)
+BuildRequires: cmake(Qt6QmlTools)
 
 %rename plasma6-merkuro
 
