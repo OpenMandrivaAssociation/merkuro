@@ -1,0 +1,22 @@
+diff -Naur a/src/mail/CMakeLists.txt b/src/mail/CMakeLists.txt
+--- a/src/mail/CMakeLists.txt
++++ b/src/mail/CMakeLists.txt
+@@ -114,7 +114,6 @@
+         org.kde.kidentitymanagement
+         org.kde.pim.mimetreeparser
+         org.kde.mailcommon
+-        org.kde.mailtransport
+ )
+ 
+ ecm_target_qml_sources(merkuro_mail_static SOURCES
+diff -Naur a/src/mail/settings/CMakeLists.txt b/src/mail/settings/CMakeLists.txt
+--- a/src/mail/settings/CMakeLists.txt
++++ b/src/mail/settings/CMakeLists.txt
+@@ -15,7 +15,6 @@
+         org.kde.kirigamiaddons.delegates
+         org.kde.kirigamiaddons.formcard
+         org.kde.kirigamiaddons.settings
+-        org.kde.mailtransport
+         org.kde.merkuro.mail
+     QML_FILES
+         AccountSettingsPage.qml

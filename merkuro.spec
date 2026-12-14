@@ -11,6 +11,9 @@ Source0:	https://invent.kde.org/pim/merkuro/-/archive/%{gitbranch}/merkuro-%{git
 %else
 Source0:        https://download.kde.org/%{stable}/release-service/%{version}/src/merkuro-%{version}.tar.xz
 %endif
+# 26.12 lists org.kde.mailtransport as a QML dependency. That module is not
+# part of kmailtransport 26.12.0. Merkuro calls MailTransport from C++.
+Patch0: merkuro-no-mailtransport-qml.patch
 # AddressBookMenu.qml imports org.kde.merkuro, which exists only in the Flatpak
 # launcher. MailBoxListPage.qml imports org.kde.raven, but MailBoxList lives in
 # org.kde.merkuro.mail. Neither module is packaged.
